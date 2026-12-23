@@ -14,7 +14,7 @@
   <a href="https://akash-pandey-portfolio.web.app">
     <img src="https://img.shields.io/badge/🌐_Live_3D_Portfolio-akash--pandey--portfolio.web.app-0284C7?style=for-the-badge" alt="Live 3D Portfolio" />
   </a>
-  <a href="https://wa.me/918004714855">
+  <a href="https://wa.me/917428342558">
     <img src="https://img.shields.io/badge/WhatsApp-Hire_Me-10B981?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
   <a href="mailto:akp991892@gmail.com">
