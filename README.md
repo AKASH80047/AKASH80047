@@ -1,134 +1,147 @@
-# 👋 Hi, I'm Akash Pandey
-
-<h3 align="center">Flutter Developer | Mobile App Engineer | Open Source Contributor</h3>
-
 <p align="center">
   <a href="https://akash-pandey-portfolio.web.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Beautiful+Flutter+Applications;Turning+Ideas+Into+Mobile+Experiences;Firebase+%7C+REST+APIs+%7C+State+Management;Clean+Code.+Scalable+Apps.+Better+UX." alt="Typing SVG" />
+    <img src="./header.svg" alt="Akash Pandey — 3D Portfolio Header" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://akash-pandey-portfolio.web.app">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-0F172A?style=for-the-badge" alt="Portfolio" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=3D+Interactive+Flutter+Portfolio+is+Live!;Building+Production+Android+%26+iOS+Apps;FieldOps+Pro+%7C+Sellhub+%7C+FinTech+%26+AI+SaaS;Clean+Architecture+%E2%80%A2+BLoC+%E2%80%A2+Riverpod+%E2%80%A2+Firebase" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://akash-pandey-portfolio.web.app">
+    <img src="https://img.shields.io/badge/🌐_Live_3D_Portfolio-akash--pandey--portfolio.web.app-0284C7?style=for-the-badge" alt="Live 3D Portfolio" />
+  </a>
+  <a href="https://wa.me/918004714855">
+    <img src="https://img.shields.io/badge/WhatsApp-Hire_Me-10B981?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
   <a href="mailto:akp991892@gmail.com">
     <img src="https://img.shields.io/badge/Email-Let's_Connect-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/AKASH80047">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AKASH80047&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=AKASH80047&style=for-the-badge&color=0F172A&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a **Mobile App Developer specializing in Flutter and Dart**, passionate about building responsive, maintainable, and user-friendly applications for Android, iOS, and the web.
+I'm **Akash Pandey**, a **Flutter, Android & iOS Developer** and **3D UI Architect** specializing in high-performance cross-platform mobile apps, interactive 3D/glassmorphic experiences, and scalable SaaS platforms.
 
-I enjoy turning ideas into practical products through thoughtful UI/UX, reliable API integrations, scalable architecture, and efficient state management.
+- 📱 **Cross-Platform Mastery:** Production Android, iOS, and Flutter Web apps running at smooth **60 FPS**.
+- 🧊 **3D Interactive UI:** Custom `Matrix4` perspective tilt cards, orbital 3D tech halos, 3D carousels, and live fountain-pen signature animations in pure Flutter.
+- 🏗️ **Clean Architecture:** BLoC, Riverpod, Provider, GetIt DI, Dio REST/WebSockets, and Firebase.
+- 🤝 **Global Freelancer:** 100% Job Success Score, serving clients across the USA, UK, Germany, and Singapore.
 
-- 📱 Building cross-platform applications with Flutter and Dart.
-- 🏗️ Exploring Clean Architecture and maintainable application design.
-- 🔥 Working with Firebase, REST APIs, and backend integrations.
-- 🎨 Focused on modern UI/UX, responsive layouts, and smooth animations.
-- 🤝 Interested in freelance projects, collaboration, and open-source contributions.
-- 💬 Ask me about Flutter, Dart, Firebase, API integration, and state management.
-- 🌐 Portfolio: [akash-pandey-portfolio.web.app](https://akash-pandey-portfolio.web.app)
-- 📩 Email: [akp991892@gmail.com](mailto:akp991892@gmail.com)
+---
+
+## 💻 Flagship Live Projects & Case Studies
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛠️ FieldOps Pro — AI Field Service SaaS</h3>
+      <p><b>Enterprise CRM & Dispatch Platform</b> with role-scoped workspaces for Customers, Technicians, and Admins, live job assignment, and secure payments.</p>
+      <p><code>Flutter</code> · <code>BLoC</code> · <code>GetIt</code> · <code>Dio</code> · <code>Firebase</code></p>
+      <p>
+        <a href="https://fieldops-pro-1cf37.web.app"><img src="https://img.shields.io/badge/🚀_Live_Demo-Open_App-10B981?style=flat-square" alt="Live Demo"/></a>
+        <a href="https://github.com/AKASH80047/Fieldops-Ops-Pro"><img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=flat-square&logo=github" alt="GitHub"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛍️ Sellhub — Multi-Vendor Marketplace</h3>
+      <p><b>E-Commerce & Seller Hub</b> featuring multi-category product discovery, instant filtering, interactive cart checkout, and seller inventory analytics.</p>
+      <p><code>Flutter</code> · <code>Clean Architecture</code> · <code>REST APIs</code> · <code>Material 3</code></p>
+      <p>
+        <a href="https://sellhub-4216b.web.app/#/auth/login"><img src="https://img.shields.io/badge/🚀_Live_Demo-Open_App-10B981?style=flat-square" alt="Live Demo"/></a>
+        <a href="https://github.com/AKASH80047/Sellhub"><img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=flat-square&logo=github" alt="GitHub"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧊 3D Interactive Developer Portfolio</h3>
+      <p><b>Pure-Flutter 3D Experience</b> featuring a live fountain-pen signature intro, 3D orbital halo, perspective app carousel, and glassmorphic tilt cards.</p>
+      <p><code>Flutter Web</code> · <code>Matrix4 3D</code> · <code>Riverpod</code> · <code>GoRouter</code></p>
+      <p>
+        <a href="https://akash-pandey-portfolio.web.app"><img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_Site-0284C7?style=flat-square" alt="Live Demo"/></a>
+        <a href="https://github.com/AKASH80047/Portfolio"><img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=flat-square&logo=github" alt="GitHub"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💸 Expense Tracker — FinTech Analytics</h3>
+      <p><b>Personal Finance & Budget Suite</b> with real-time transaction ledger, monthly turnover bar charts, category budgeting, and authenticated sessions.</p>
+      <p><code>Flutter</code> · <code>Node.js</code> · <code>Express</code> · <code>MongoDB</code></p>
+      <p>
+        <a href="https://akash80047.github.io/Expense-Tracker/"><img src="https://img.shields.io/badge/🚀_Live_Demo-Open_App-10B981?style=flat-square" alt="Live Demo"/></a>
+        <a href="https://github.com/AKASH80047/Expense-managment-system"><img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=flat-square&logo=github" alt="GitHub"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐄 Startup Dairy Farming App</h3>
+      <p><b>AgriTech Livestock & Milk Yield App</b> built for outdoor farm usability with high-contrast controls, herd records, and analytics.</p>
+      <p><code>Flutter</code> · <code>Provider</code> · <code>Local DB</code> · <code>Analytics</code></p>
+      <p>
+        <a href="https://web-two-gamma-52.vercel.app/#/home"><img src="https://img.shields.io/badge/🚀_Live_Demo-Open_App-10B981?style=flat-square" alt="Live Demo"/></a>
+        <a href="https://github.com/AKASH80047/Startup-Dairy-forming-project-"><img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=flat-square&logo=github" alt="GitHub"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💼 Personal Support CRM & 🏢 Workflow</h3>
+      <p><b>Customer Support & Enterprise Workflow</b> apps organizing tickets, team operations, and Firebase-backed business processes.</p>
+      <p><code>Flutter</code> · <code>Firebase</code> · <code>Clean Architecture</code></p>
+      <p>
+        <a href="https://akash80047.github.io/Personal-Support-CRM/"><img src="https://img.shields.io/badge/🚀_CRM_Demo-Open-10B981?style=flat-square" alt="CRM Demo"/></a>
+        <a href="https://akash80047.github.io/Industry-Level-Workflow-Employee-Management-System/"><img src="https://img.shields.io/badge/🚀_Workflow_Demo-Open-10B981?style=flat-square" alt="Workflow Demo"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Polylingo — Language Learning</h3>
+      <p>Accessible language-learning mobile interface with structured lessons and clean interactive UI.</p>
+      <p>
+        <a href="https://akash80047.github.io/Polylingo-/"><img src="https://img.shields.io/badge/🚀_Live_Demo-Open-10B981?style=flat-square" alt="Live Demo"/></a>
+        <a href="https://github.com/AKASH80047/Polylingo-"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github" alt="GitHub"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍽️ Dine Easy — Food Ordering</h3>
+      <p>Modern restaurant & food-ordering UI with smooth browsing, menu cards, and order flow.</p>
+      <p>
+        <a href="https://akash80047.github.io/Dine-Easy/"><img src="https://img.shields.io/badge/🚀_Live_Demo-Open-10B981?style=flat-square" alt="Live Demo"/></a>
+        <a href="https://github.com/AKASH80047/Dine-Easy"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github" alt="GitHub"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-### Mobile Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,swift" alt="Mobile development skills" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,swift,firebase,nodejs,express,mongodb,mysql,postman,git,github,vscode,figma" alt="Tech Stack" />
 </p>
 
-### Backend, Database & APIs
-
-<p>
-  <img src="https://skillicons.dev/icons?i=firebase,nodejs,express,mongodb,mysql,postman" alt="Backend and database skills" />
+<p align="center">
+  <b>Architecture & State Management:</b> Clean Architecture · MVVM · Riverpod · BLoC · Provider · GetIt · REST APIs & WebSockets
 </p>
-
-### Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Development tools" />
-</p>
-
-**Architecture & State Management:** Clean Architecture · MVVM · Riverpod · BLoC · Provider · REST APIs
-
----
-
-## 💻 Featured Projects
-
-### 💼 Personal Support CRM
-A support and CRM application focused on organizing customer interactions and support workflows.
-
-- **Tech:** Flutter
-- **Repository:** [View Source Code](https://github.com/AKASH80047/Personal-Support-CRM)
-- **Live Demo:** [Open Application](https://akash80047.github.io/Personal-Support-CRM/)
-
-### 🐄 Dairy Farming Management
-A project focused on dairy farming workflows and management.
-
-- **Tech:** Flutter
-- **Repository:** [View Source Code](https://github.com/AKASH80047/Startup-Dairy-forming-project-)
-- **Live Demo:** [Open Application](https://web-two-gamma-52.vercel.app/#/home)
-
-### 💸 Expense Tracker
-A personal finance project designed to help users organize and track expenses.
-
-- **Tech:** Flutter
-- **Repository:** [View Source Code](https://github.com/AKASH80047/Expense-Tracker)
-- **Live Demo:** [Open Application](https://akash80047.github.io/Expense-Tracker/)
-
-### 🌐 Polylingo
-A language-learning application interface focused on an accessible learning experience.
-
-- **Tech:** Flutter
-- **Repository:** [View Source Code](https://github.com/AKASH80047/Polylingo-)
-- **Live Demo:** [Open Application](https://akash80047.github.io/Polylingo-/)
-
-### 🍽️ Dine Easy
-A restaurant and food-ordering application interface.
-
-- **Tech:** Flutter
-- **Repository:** [View Source Code](https://github.com/AKASH80047/Dine-Easy)
-- **Live Demo:** [Open Application](https://akash80047.github.io/Dine-Easy/)
-
-### 🏢 Employee Workflow Management
-An employee and workflow management project focused on organizing business processes.
-
-- **Tech:** Flutter, Firebase
-- **Repository:** [View Source Code](https://github.com/AKASH80047/Industry-Level-Workflow-Employee-Management-System)
-- **Live Demo:** [Open Application](https://akash80047.github.io/Industry-Level-Workflow-Employee-Management-System/)
 
 ---
 
 ## 🏆 Open Source Contributions
 
 ### RustChain Ecosystem
-
 Contributed to the RustChain ecosystem through bug identification, reporting, and UI issue fixes.
-
-- **Ecosystem:** RustChain / BoTTube
-- **Bounty Repository:** [RustChain Bounties](https://github.com/Scottcjn/rustchain-bounties)
-- **Reported Reward:** 95 RTC
-- **Wallet Reference:** [View Wallet Balance](https://rustchain.org/wallet/balance?miner_id=AKASH80047)
-
-*Reward and verification status should reflect the latest publicly verifiable record.*
+- **Bounty Repository:** [RustChain Bounties](https://github.com/Scottcjn/rustchain-bounties) · **Reported Reward:** `95 RTC` · [Wallet Balance](https://rustchain.org/wallet/balance?miner_id=AKASH80047)
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=AKASH80047&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
@@ -147,20 +160,14 @@ Contributed to the RustChain ecosystem through bug identification, reporting, an
 
 ## 🤝 Let's Connect
 
-I'm always open to discussing Flutter development, mobile app ideas, freelance opportunities, and open-source collaboration.
-
 <p align="center">
-  <a href="https://github.com/AKASH80047">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   <a href="https://akash-pandey-portfolio.web.app">
-    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/🌐_3D_Portfolio-Visit_Live_Site-0284C7?style=for-the-badge" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/AKASH80047">
+    <img src="https://img.shields.io/badge/GitHub-AKASH80047-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:akp991892@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-akp991892%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
-
-<p align="center">
-  <b>💙 Build. Learn. Improve. Repeat.</b>
 </p>

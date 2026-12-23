@@ -1,88 +1,137 @@
-<svg fill="none" viewBox="0 0 850 250" width="100%" height="250" xmlns="http://www.w3.org/2000/svg">
+<svg fill="none" viewBox="0 0 900 300" width="100%" height="300" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Background Gradient -->
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090D16" />
-      <stop offset="45%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#1E1B4B" />
+    <linearGradient id="bg3d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="50%" stop-color="#0B132B" />
+      <stop offset="100%" stop-color="#17153B" />
     </linearGradient>
 
-    <!-- Text Highlight Gradient -->
-    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="60%" stop-color="#F1F5F9" />
+      <stop offset="65%" stop-color="#E2E8F0" />
       <stop offset="100%" stop-color="#38BDF8" />
     </linearGradient>
 
-    <!-- Accent Border Gradient -->
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.6" />
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.3" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.1" />
+    <linearGradient id="borderNeon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.40" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.35" />
     </linearGradient>
 
-    <!-- Glow Radial Gradients -->
-    <radialGradient id="glowTop" cx="100%" cy="0%" r="60%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25" />
+    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.65" />
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.72" />
+    </linearGradient>
+
+    <radialGradient id="orbCyan" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </radialGradient>
-
-    <radialGradient id="glowBottom" cx="0%" cy="100%" r="60%">
+    <radialGradient id="orbIndigo" cx="15%" cy="90%" r="55%">
       <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22" />
       <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
     </radialGradient>
   </defs>
 
   <style>
-    .font-heavy { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 800; }
-    .font-medium { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 500; }
-    .font-mono { font-family: 'SF Mono', Monaco, 'Fira Code', Consolas, monospace; }
+    .heavy { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 800; }
+    .semi { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 600; }
+    .med { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 500; }
   </style>
 
-  <!-- Card Background -->
-  <rect x="2" y="2" width="846" height="246" rx="16" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5" />
-  
-  <!-- Glowing Background Orbs -->
-  <rect x="2" y="2" width="846" height="246" rx="16" fill="url(#glowTop)" />
-  <rect x="2" y="2" width="846" height="246" rx="16" fill="url(#glowBottom)" />
+  <!-- Outer 3D Card -->
+  <rect x="2" y="2" width="896" height="296" rx="18" fill="url(#bg3d)" stroke="url(#borderNeon)" stroke-width="1.6" />
+  <rect x="2" y="2" width="896" height="296" rx="18" fill="url(#orbCyan)" />
+  <rect x="2" y="2" width="896" height="296" rx="18" fill="url(#orbIndigo)" />
 
-  <!-- Top Pill Badge -->
-  <rect x="36" y="26" width="370" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1" />
-  <circle cx="52" cy="41" r="4.5" fill="#38BDF8" />
-  <text x="65" y="46" fill="#38BDF8" class="font-medium" font-size="12" letter-spacing="1">SENIOR MOBILE &amp; SYSTEMS ARCHITECT</text>
-
-  <!-- Name Heading -->
-  <text x="36" y="105" fill="url(#textGrad)" class="font-heavy" font-size="38" letter-spacing="-0.5">Akash Pandey</text>
-
-  <!-- Subtitle -->
-  <text x="36" y="136" fill="#94A3B8" class="font-medium" font-size="15">High-Performance Flutter 3.x • Android Core • Distributed Go Systems • Generative AI</text>
-
-  <!-- Metric Badges Row -->
-  <!-- Pill 1: Lifetime Contributions -->
-  <g transform="translate(36, 172)">
-    <rect x="0" y="0" width="180" height="42" rx="8" fill="#1E293B" fill-opacity="0.8" stroke="#334155" stroke-width="1" />
-    <text x="14" y="26" fill="#38BDF8" class="font-heavy" font-size="16">269+</text>
-    <text x="64" y="26" fill="#CBD5E1" class="font-medium" font-size="12">Contributions</text>
+  <!-- Subtle 3D Perspective Grid Floor -->
+  <g stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1">
+    <line x1="60" y1="298" x2="260" y2="175" />
+    <line x1="210" y1="298" x2="340" y2="175" />
+    <line x1="360" y1="298" x2="420" y2="175" />
+    <line x1="510" y1="298" x2="500" y2="175" />
+    <line x1="660" y1="298" x2="580" y2="175" />
+    <line x1="810" y1="298" x2="660" y2="175" />
+    <line x1="120" y1="262" x2="780" y2="262" />
+    <line x1="185" y1="230" x2="725" y2="230" />
+    <line x1="235" y1="200" x2="680" y2="200" />
   </g>
 
-  <!-- Pill 2: Open Source PRs -->
-  <g transform="translate(228, 172)">
-    <rect x="0" y="0" width="180" height="42" rx="8" fill="#1E293B" fill-opacity="0.8" stroke="#334155" stroke-width="1" />
-    <text x="14" y="26" fill="#38BDF8" class="font-heavy" font-size="16">36+</text>
-    <text x="52" y="26" fill="#CBD5E1" class="font-medium" font-size="12">Authored PRs</text>
+  <!-- Right Side: 3D Isometric Cube & Floating Tech Nodes -->
+  <g transform="translate(650, 44)">
+    <!-- Ambient ring -->
+    <ellipse cx="95" cy="105" rx="92" ry="38" transform="rotate(-14 95 105)" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="5 5" />
+    <circle cx="176" cy="82" r="4" fill="#38BDF8" />
+
+    <!-- 3D Isometric Cube -->
+    <!-- Top face -->
+    <polygon points="95,28 162,64 95,100 28,64" fill="url(#cubeTop)" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.4" />
+    <!-- Left face -->
+    <polygon points="28,64 95,100 95,172 28,136" fill="url(#cubeLeft)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" />
+    <!-- Right face -->
+    <polygon points="162,64 95,100 95,172 162,136" fill="url(#cubeRight)" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.2" />
+
+    <!-- Inner 3D core -->
+    <polygon points="95,52 132,72 95,92 58,72" fill="#38BDF8" fill-opacity="0.25" stroke="#E0F2FE" stroke-opacity="0.7" stroke-width="1" />
+    <text x="95" y="76" text-anchor="middle" fill="#FFFFFF" class="heavy" font-size="13">3D UI</text>
+
+    <!-- Floating 3D Glass Badges around Cube -->
+    <rect x="-12" y="18" width="68" height="24" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#3DDC84" stroke-opacity="0.7" stroke-width="1" />
+    <text x="22" y="34" text-anchor="middle" fill="#3DDC84" class="semi" font-size="10.5">Android</text>
+
+    <rect x="136" y="14" width="54" height="24" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1" />
+    <text x="163" y="30" text-anchor="middle" fill="#38BDF8" class="semi" font-size="10.5">iOS</text>
+
+    <rect x="-16" y="152" width="68" height="24" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#60A5FA" stroke-opacity="0.7" stroke-width="1" />
+    <text x="18" y="168" text-anchor="middle" fill="#60A5FA" class="semi" font-size="10.5">Flutter</text>
+
+    <rect x="132" y="152" width="68" height="24" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#A78BFA" stroke-opacity="0.7" stroke-width="1" />
+    <text x="166" y="168" text-anchor="middle" fill="#A78BFA" class="semi" font-size="10.5">Gen AI</text>
   </g>
 
-  <!-- Pill 3: Repositories -->
-  <g transform="translate(420, 172)">
-    <rect x="0" y="0" width="180" height="42" rx="8" fill="#1E293B" fill-opacity="0.8" stroke="#334155" stroke-width="1" />
-    <text x="14" y="26" fill="#38BDF8" class="font-heavy" font-size="16">61</text>
-    <text x="44" y="26" fill="#CBD5E1" class="font-medium" font-size="12">Repositories</text>
-  </g>
+  <!-- Left Content -->
+  <!-- Status Pill -->
+  <rect x="38" y="30" width="290" height="28" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="54" cy="44" r="4" fill="#34D399" />
+  <text x="66" y="48" fill="#34D399" class="semi" font-size="11" letter-spacing="0.9">AVAILABLE FOR PROJECTS &amp; FULL-TIME</text>
 
-  <!-- Pill 4: Code Quality / FPS -->
-  <g transform="translate(612, 172)">
-    <rect x="0" y="0" width="200" height="42" rx="8" fill="#1E293B" fill-opacity="0.8" stroke="#334155" stroke-width="1" />
-    <text x="14" y="26" fill="#38BDF8" class="font-heavy" font-size="16">60 FPS</text>
-    <text x="74" y="26" fill="#CBD5E1" class="font-medium" font-size="12">Clean Arch</text>
+  <!-- Name & Role -->
+  <text x="38" y="106" fill="url(#titleGrad)" class="heavy" font-size="42" letter-spacing="-0.6">Akash Pandey</text>
+  <text x="38" y="138" fill="#38BDF8" class="semi" font-size="18">Flutter, Android &amp; iOS Developer • 3D UI Architect</text>
+  <text x="38" y="166" fill="#94A3B8" class="med" font-size="13.5">Clean Architecture · Riverpod &amp; BLoC · Firebase · Live Web &amp; Mobile SaaS</text>
+
+  <!-- 3D Glass Metric Slabs -->
+  <g transform="translate(38, 206)">
+    <!-- Slab 1 -->
+    <rect x="0" y="4" width="136" height="52" rx="12" fill="#0284C7" fill-opacity="0.28" />
+    <rect x="0" y="0" width="136" height="52" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1" />
+    <text x="14" y="23" fill="#38BDF8" class="heavy" font-size="16">45+</text>
+    <text x="14" y="41" fill="#CBD5E1" class="med" font-size="11">Mobile &amp; AI Apps</text>
+
+    <!-- Slab 2 -->
+    <rect x="148" y="4" width="144" height="52" rx="12" fill="#059669" fill-opacity="0.28" />
+    <rect x="148" y="0" width="144" height="52" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#34D399" stroke-opacity="0.42" stroke-width="1" />
+    <text x="162" y="23" fill="#34D399" class="heavy" font-size="16">100% JSS</text>
+    <text x="162" y="41" fill="#CBD5E1" class="med" font-size="11">Top-Rated Freelancer</text>
+
+    <!-- Slab 3 -->
+    <rect x="304" y="4" width="140" height="52" rx="12" fill="#4F46E5" fill-opacity="0.28" />
+    <rect x="304" y="0" width="140" height="52" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#818CF8" stroke-opacity="0.42" stroke-width="1" />
+    <text x="318" y="23" fill="#A5B4FC" class="heavy" font-size="16">60 FPS</text>
+    <text x="318" y="41" fill="#CBD5E1" class="med" font-size="11">3D Interactive UI</text>
+
+    <!-- Slab 4 -->
+    <rect x="456" y="4" width="142" height="52" rx="12" fill="#0EA5E9" fill-opacity="0.28" />
+    <rect x="456" y="0" width="142" height="52" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1" />
+    <text x="470" y="23" fill="#FFFFFF" class="heavy" font-size="15">Live 3D Web</text>
+    <text x="470" y="41" fill="#38BDF8" class="med" font-size="11">Visit Portfolio →</text>
   </g>
 </svg>
