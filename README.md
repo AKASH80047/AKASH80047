@@ -43,6 +43,32 @@ I'm **Akash Pandey**, a **Flutter, Android & iOS Developer** and **3D UI Archite
 - 🏗️ **Clean Architecture:** BLoC, Riverpod, Provider, GetIt DI, Dio REST/WebSockets, and Firebase.
 - 🤝 **Global Freelancer:** **Upwork Top Rated Plus** (100% Job Success Score • Top 1% Global Talent), **Handshake Platform** AI & Mobile Contributor, and direct contract consultant across the USA, UK, Germany, UAE, and Singapore.
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
+  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+</p>
+
+### 📱 What I Build for Clients
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h4>📲 Android &amp; iOS Apps</h4>
+      <p>Pixel-perfect cross-platform mobile apps with native feel, biometric auth, push notifications &amp; deep linking.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h4>🧊 60 FPS Interactive 3D UI</h4>
+      <p>Custom animations, glassmorphism, 3D tilt cards &amp; smooth gestures that make products stand out.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h4>🚀 Store Launch &amp; SaaS</h4>
+      <p>End-to-end Play Store, App Store &amp; Firebase Web deployment backed by Clean Architecture.</p>
+    </td>
+  </tr>
+</table>
+
 ### 🌟 Verified Freelance Credentials
 | Platform | Status / Badge | Focus |
 | :--- | :--- | :--- |

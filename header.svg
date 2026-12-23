@@ -1,7 +1,7 @@
-<svg fill="none" viewBox="0 0 900 300" width="100%" height="300" xmlns="http://www.w3.org/2000/svg">
+<svg fill="none" viewBox="0 0 900 310" width="100%" height="310" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg3d" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050814" />
+      <stop offset="0%" stop-color="#040712" />
       <stop offset="50%" stop-color="#0B132B" />
       <stop offset="100%" stop-color="#17153B" />
     </linearGradient>
@@ -15,24 +15,26 @@
     <linearGradient id="borderNeon" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.75" />
       <stop offset="50%" stop-color="#818CF8" stop-opacity="0.40" />
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.40" />
     </linearGradient>
 
-    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.22" />
-    </linearGradient>
-    <linearGradient id="cubeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.36" />
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.65" />
-    </linearGradient>
-    <linearGradient id="cubeRight" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.34" />
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.72" />
+    <linearGradient id="phoneBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#090D16" />
     </linearGradient>
 
-    <radialGradient id="orbCyan" cx="85%" cy="15%" r="55%">
+    <linearGradient id="phoneScreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#060B19" />
+    </linearGradient>
+
+    <linearGradient id="cardGlow" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.14" />
+    </linearGradient>
+
+    <radialGradient id="orbCyan" cx="84%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30" />
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbIndigo" cx="15%" cy="90%" r="55%">
@@ -48,90 +50,133 @@
   </style>
 
   <!-- Outer 3D Card -->
-  <rect x="2" y="2" width="896" height="296" rx="18" fill="url(#bg3d)" stroke="url(#borderNeon)" stroke-width="1.6" />
-  <rect x="2" y="2" width="896" height="296" rx="18" fill="url(#orbCyan)" />
-  <rect x="2" y="2" width="896" height="296" rx="18" fill="url(#orbIndigo)" />
+  <rect x="2" y="2" width="896" height="306" rx="18" fill="url(#bg3d)" stroke="url(#borderNeon)" stroke-width="1.6" />
+  <rect x="2" y="2" width="896" height="306" rx="18" fill="url(#orbCyan)" />
+  <rect x="2" y="2" width="896" height="306" rx="18" fill="url(#orbIndigo)" />
 
   <!-- Subtle 3D Perspective Grid Floor -->
   <g stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1">
-    <line x1="60" y1="298" x2="260" y2="175" />
-    <line x1="210" y1="298" x2="340" y2="175" />
-    <line x1="360" y1="298" x2="420" y2="175" />
-    <line x1="510" y1="298" x2="500" y2="175" />
-    <line x1="660" y1="298" x2="580" y2="175" />
-    <line x1="810" y1="298" x2="660" y2="175" />
-    <line x1="120" y1="262" x2="780" y2="262" />
-    <line x1="185" y1="230" x2="725" y2="230" />
-    <line x1="235" y1="200" x2="680" y2="200" />
+    <line x1="60" y1="308" x2="260" y2="185" />
+    <line x1="210" y1="308" x2="340" y2="185" />
+    <line x1="360" y1="308" x2="420" y2="185" />
+    <line x1="510" y1="308" x2="500" y2="185" />
+    <line x1="660" y1="308" x2="580" y2="185" />
+    <line x1="810" y1="308" x2="660" y2="185" />
+    <line x1="120" y1="272" x2="780" y2="272" />
+    <line x1="185" y1="240" x2="725" y2="240" />
+    <line x1="235" y1="210" x2="680" y2="210" />
   </g>
 
-  <!-- Right Side: 3D Isometric Cube & Floating Tech Nodes -->
-  <g transform="translate(650, 44)">
-    <!-- Ambient ring -->
-    <ellipse cx="95" cy="105" rx="92" ry="38" transform="rotate(-14 95 105)" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="5 5" />
-    <circle cx="176" cy="82" r="4" fill="#38BDF8" />
+  <!-- Right Side: 3D Smartphone Mockup + Orbital Halo + Mobile Platform Badges -->
+  <g transform="translate(628, 22)">
+    <!-- 3D Orbital Ring behind Phone -->
+    <ellipse cx="122" cy="132" rx="116" ry="44" transform="rotate(-14 122 132)" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="5 5" />
+    <circle cx="230" cy="105" r="4.5" fill="#38BDF8" />
+    <circle cx="14" cy="158" r="3.5" fill="#34D399" />
 
-    <!-- 3D Isometric Cube -->
-    <!-- Top face -->
-    <polygon points="95,28 162,64 95,100 28,64" fill="url(#cubeTop)" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.4" />
-    <!-- Left face -->
-    <polygon points="28,64 95,100 95,172 28,136" fill="url(#cubeLeft)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" />
-    <!-- Right face -->
-    <polygon points="162,64 95,100 95,172 162,136" fill="url(#cubeRight)" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.2" />
+    <!-- 3D Phone Side Edge Thickness -->
+    <rect x="66" y="22" width="120" height="226" rx="22" transform="rotate(-6 126 135)" fill="#0284C7" fill-opacity="0.35" />
 
-    <!-- Inner 3D core -->
-    <polygon points="95,52 132,72 95,92 58,72" fill="#38BDF8" fill-opacity="0.25" stroke="#E0F2FE" stroke-opacity="0.7" stroke-width="1" />
-    <text x="95" y="76" text-anchor="middle" fill="#FFFFFF" class="heavy" font-size="13">3D UI</text>
+    <!-- Tilted Smartphone Frame -->
+    <g transform="rotate(-6 122 132)">
+      <rect x="62" y="18" width="120" height="226" rx="22" fill="url(#phoneBody)" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.6" />
+      <!-- Screen -->
+      <rect x="69" y="25" width="106" height="212" rx="16" fill="url(#phoneScreen)" />
+      <!-- Dynamic Island -->
+      <rect x="103" y="31" width="38" height="9" rx="4.5" fill="#020617" stroke="#334155" stroke-width="0.8" />
 
-    <!-- Floating 3D Glass Badges around Cube -->
-    <rect x="-12" y="18" width="68" height="24" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#3DDC84" stroke-opacity="0.7" stroke-width="1" />
-    <text x="22" y="34" text-anchor="middle" fill="#3DDC84" class="semi" font-size="10.5">Android</text>
+      <!-- App UI Inside Phone -->
+      <text x="80" y="56" fill="#38BDF8" class="heavy" font-size="9.5">MOBILE ARCHITECT</text>
+      <text x="80" y="70" fill="#FFFFFF" class="heavy" font-size="12">Flutter 3D UI</text>
 
-    <rect x="136" y="14" width="54" height="24" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1" />
-    <text x="163" y="30" text-anchor="middle" fill="#38BDF8" class="semi" font-size="10.5">iOS</text>
+      <!-- Mini 3D App Card inside phone -->
+      <rect x="78" y="80" width="88" height="50" rx="10" fill="url(#cardGlow)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="94" cy="96" r="7" fill="#10B981" fill-opacity="0.25" stroke="#34D399" stroke-width="1" />
+      <text x="106" y="99" fill="#FFFFFF" class="semi" font-size="9">FieldOps Pro</text>
+      <text x="86" y="118" fill="#94A3B8" class="med" font-size="7.5">Android · iOS · Web</text>
 
-    <rect x="-16" y="152" width="68" height="24" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#60A5FA" stroke-opacity="0.7" stroke-width="1" />
-    <text x="18" y="168" text-anchor="middle" fill="#60A5FA" class="semi" font-size="10.5">Flutter</text>
+      <!-- Second App Card inside phone -->
+      <rect x="78" y="138" width="88" height="44" rx="10" fill="#1E293B" fill-opacity="0.75" stroke="#818CF8" stroke-opacity="0.40" stroke-width="1" />
+      <text x="86" y="155" fill="#E2E8F0" class="semi" font-size="9">Sellhub Store</text>
+      <text x="86" y="170" fill="#38BDF8" class="med" font-size="7.5">60 FPS • Clean Arch</text>
 
-    <rect x="132" y="152" width="68" height="24" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#A78BFA" stroke-opacity="0.7" stroke-width="1" />
-    <text x="166" y="168" text-anchor="middle" fill="#A78BFA" class="semi" font-size="10.5">Gen AI</text>
+      <!-- Bottom CTA Pill inside phone -->
+      <rect x="78" y="192" width="88" height="24" rx="12" fill="#10B981" />
+      <text x="122" y="207" text-anchor="middle" fill="#FFFFFF" class="heavy" font-size="9">Hire on Upwork</text>
+
+      <!-- Home Indicator -->
+      <rect x="102" y="227" width="40" height="3.5" rx="2" fill="#64748B" />
+    </g>
+
+    <!-- Floating 3D Platform Badges around the Phone -->
+    <!-- Android Badge -->
+    <g transform="translate(-8, 36)">
+      <rect x="0" y="3" width="80" height="28" rx="14" fill="#059669" fill-opacity="0.32" />
+      <rect x="0" y="0" width="80" height="28" rx="14" fill="#0F172A" fill-opacity="0.94" stroke="#3DDC84" stroke-opacity="0.75" stroke-width="1.1" />
+      <circle cx="15" cy="14" r="4" fill="#3DDC84" />
+      <text x="25" y="18" fill="#3DDC84" class="semi" font-size="11">Android</text>
+    </g>
+
+    <!-- iOS Badge -->
+    <g transform="translate(178, 28)">
+      <rect x="0" y="3" width="64" height="28" rx="14" fill="#0284C7" fill-opacity="0.32" />
+      <rect x="0" y="0" width="64" height="28" rx="14" fill="#0F172A" fill-opacity="0.94" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.1" />
+      <circle cx="15" cy="14" r="4" fill="#38BDF8" />
+      <text x="25" y="18" fill="#38BDF8" class="semi" font-size="11">iOS</text>
+    </g>
+
+    <!-- Flutter Badge -->
+    <g transform="translate(-14, 198)">
+      <rect x="0" y="3" width="76" height="28" rx="14" fill="#2563EB" fill-opacity="0.32" />
+      <rect x="0" y="0" width="76" height="28" rx="14" fill="#0F172A" fill-opacity="0.94" stroke="#60A5FA" stroke-opacity="0.75" stroke-width="1.1" />
+      <circle cx="15" cy="14" r="4" fill="#60A5FA" />
+      <text x="25" y="18" fill="#60A5FA" class="semi" font-size="11">Flutter</text>
+    </g>
+
+    <!-- 60 FPS Badge -->
+    <g transform="translate(172, 200)">
+      <rect x="0" y="3" width="74" height="28" rx="14" fill="#6366F1" fill-opacity="0.32" />
+      <rect x="0" y="0" width="74" height="28" rx="14" fill="#0F172A" fill-opacity="0.94" stroke="#A78BFA" stroke-opacity="0.75" stroke-width="1.1" />
+      <circle cx="15" cy="14" r="4" fill="#A78BFA" />
+      <text x="25" y="18" fill="#A78BFA" class="semi" font-size="11">60 FPS</text>
+    </g>
   </g>
 
   <!-- Left Content -->
   <!-- Status Pill -->
-  <rect x="38" y="30" width="290" height="28" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
-  <circle cx="54" cy="44" r="4" fill="#34D399" />
-  <text x="66" y="48" fill="#34D399" class="semi" font-size="11" letter-spacing="0.9">AVAILABLE FOR PROJECTS &amp; FULL-TIME</text>
+  <rect x="38" y="28" width="290" height="28" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="54" cy="42" r="4" fill="#34D399" />
+  <text x="66" y="46" fill="#34D399" class="semi" font-size="11" letter-spacing="0.9">AVAILABLE FOR PROJECTS &amp; FULL-TIME</text>
 
   <!-- Name & Role -->
   <text x="38" y="106" fill="url(#titleGrad)" class="heavy" font-size="42" letter-spacing="-0.6">Akash Pandey</text>
-  <text x="38" y="138" fill="#38BDF8" class="semi" font-size="18">Flutter, Android &amp; iOS Developer • 3D UI Architect</text>
-  <text x="38" y="166" fill="#94A3B8" class="med" font-size="13.5">Clean Architecture · Riverpod &amp; BLoC · Firebase · Live Web &amp; Mobile SaaS</text>
+  <text x="38" y="138" fill="#38BDF8" class="semi" font-size="18">Mobile App Developer (Android &amp; iOS) • 3D UI Architect</text>
+  <text x="38" y="166" fill="#94A3B8" class="med" font-size="13.5">Flutter 3.x · Swift &amp; SwiftUI · Riverpod &amp; BLoC · Firebase · Live SaaS</text>
 
   <!-- 3D Glass Metric Slabs -->
-  <g transform="translate(38, 206)">
+  <g transform="translate(38, 212)">
     <!-- Slab 1 -->
-    <rect x="0" y="4" width="136" height="52" rx="12" fill="#0284C7" fill-opacity="0.28" />
-    <rect x="0" y="0" width="136" height="52" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1" />
+    <rect x="0" y="4" width="132" height="52" rx="12" fill="#0284C7" fill-opacity="0.28" />
+    <rect x="0" y="0" width="132" height="52" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1" />
     <text x="14" y="23" fill="#38BDF8" class="heavy" font-size="16">45+</text>
     <text x="14" y="41" fill="#CBD5E1" class="med" font-size="11">Mobile &amp; AI Apps</text>
 
     <!-- Slab 2 -->
-    <rect x="148" y="4" width="144" height="52" rx="12" fill="#059669" fill-opacity="0.28" />
-    <rect x="148" y="0" width="144" height="52" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#34D399" stroke-opacity="0.42" stroke-width="1" />
-    <text x="162" y="23" fill="#34D399" class="heavy" font-size="16">100% JSS</text>
-    <text x="162" y="41" fill="#CBD5E1" class="med" font-size="11">Top-Rated Freelancer</text>
+    <rect x="144" y="4" width="136" height="52" rx="12" fill="#059669" fill-opacity="0.28" />
+    <rect x="144" y="0" width="136" height="52" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#34D399" stroke-opacity="0.42" stroke-width="1" />
+    <text x="158" y="23" fill="#34D399" class="heavy" font-size="15">Top Rated+</text>
+    <text x="158" y="41" fill="#CBD5E1" class="med" font-size="11">Upwork Freelancer</text>
 
     <!-- Slab 3 -->
-    <rect x="304" y="4" width="140" height="52" rx="12" fill="#4F46E5" fill-opacity="0.28" />
-    <rect x="304" y="0" width="140" height="52" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#818CF8" stroke-opacity="0.42" stroke-width="1" />
-    <text x="318" y="23" fill="#A5B4FC" class="heavy" font-size="16">60 FPS</text>
-    <text x="318" y="41" fill="#CBD5E1" class="med" font-size="11">3D Interactive UI</text>
+    <rect x="292" y="4" width="132" height="52" rx="12" fill="#4F46E5" fill-opacity="0.28" />
+    <rect x="292" y="0" width="132" height="52" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#818CF8" stroke-opacity="0.42" stroke-width="1" />
+    <text x="306" y="23" fill="#A5B4FC" class="heavy" font-size="16">60 FPS</text>
+    <text x="306" y="41" fill="#CBD5E1" class="med" font-size="11">3D Interactive UI</text>
 
     <!-- Slab 4 -->
-    <rect x="456" y="4" width="142" height="52" rx="12" fill="#0EA5E9" fill-opacity="0.28" />
-    <rect x="456" y="0" width="142" height="52" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1" />
-    <text x="470" y="23" fill="#FFFFFF" class="heavy" font-size="15">Live 3D Web</text>
-    <text x="470" y="41" fill="#38BDF8" class="med" font-size="11">Visit Portfolio →</text>
+    <rect x="436" y="4" width="136" height="52" rx="12" fill="#0EA5E9" fill-opacity="0.28" />
+    <rect x="436" y="0" width="136" height="52" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1" />
+    <text x="450" y="23" fill="#FFFFFF" class="heavy" font-size="15">Live 3D Web</text>
+    <text x="450" y="41" fill="#38BDF8" class="med" font-size="11">Explore Apps →</text>
   </g>
 </svg>
