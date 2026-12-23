@@ -17,13 +17,18 @@
   <a href="https://wa.me/917428342558">
     <img src="https://img.shields.io/badge/WhatsApp-Hire_Me-10B981?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
+  <a href="https://www.upwork.com/freelancers/~01436b4516f5f10cdf">
+    <img src="https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
+  </a>
   <a href="https://www.linkedin.com/in/akash106/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:akp991892@gmail.com">
     <img src="https://img.shields.io/badge/Email-Let's_Connect-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Upwork-Top_Rated_Plus-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork Top Rated Plus" />
+  <a href="https://www.upwork.com/freelancers/~01436b4516f5f10cdf">
+    <img src="https://img.shields.io/badge/Upwork-Top_Rated_Plus-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork Top Rated Plus" />
+  </a>
   <img src="https://komarev.com/ghpvc/?username=AKASH80047&style=for-the-badge&color=0F172A&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
@@ -41,7 +46,7 @@ I'm **Akash Pandey**, a **Flutter, Android & iOS Developer** and **3D UI Archite
 ### 🌟 Verified Freelance Credentials
 | Platform | Status / Badge | Focus |
 | :--- | :--- | :--- |
-| **Upwork** | `Top Rated Plus` | Full-Cycle Flutter, Android, iOS & AI Apps |
+| [**Upwork**](https://www.upwork.com/freelancers/~01436b4516f5f10cdf) | `Top Rated Plus` | Full-Cycle Flutter, Android, iOS & AI Apps |
 | **Handshake Platform** | `Part-Time AI & Tech Contributor` | AI Model Evaluation, Workflows & Mobile Dev |
 | **Global Enterprise** | `Contract Consultant` | USA, UK, Germany, UAE & Singapore Clients |
 | **Direct / Freelance** | `Available for Hire` | [WhatsApp](https://wa.me/917428342558) · [Email](mailto:akp991892@gmail.com) · [LinkedIn](https://www.linkedin.com/in/akash106/) |
@@ -178,6 +183,9 @@ Contributed to the RustChain ecosystem through bug identification, reporting, an
   </a>
   <a href="https://github.com/AKASH80047">
     <img src="https://img.shields.io/badge/GitHub-AKASH80047-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.upwork.com/freelancers/~01436b4516f5f10cdf">
+    <img src="https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
   </a>
   <a href="https://www.linkedin.com/in/akash106/">
     <img src="https://img.shields.io/badge/LinkedIn-akash106-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
